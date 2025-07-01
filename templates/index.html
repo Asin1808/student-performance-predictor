@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Login</title></head>
+  <body>
+    <h1>Enter Student Details</h1>
+    <form method="POST" action="/predict">
+      <input type="text" name="name" placeholder="Name" required>
+      <input type="number" name="marks" placeholder="Marks" required>
+      <button type="submit">Predict</button>
+    </form>
+  </body>
+</html>
+
